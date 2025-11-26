@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batik Garutan RM - Katalog Batik Tradisional</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #8B4513; /* Warna coklat untuk tema batik */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .contact-links a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #25D366; /* Hijau untuk WhatsApp */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .contact-links a:hover {
+            background-color: #128C7E;
+        }
+        .contact-links a:nth-child(2) { background-color: #FF6B35; } /* Oranye untuk Shopee */
+        .contact-links a:nth-child(2):hover { background-color: #E55A2B; }
+        .contact-links a:nth-child(3) { background-color: #000000; } /* Hitam untuk TikTok */
+        .contact-links a:nth-child(3):hover { background-color: #333; }
+        .contact-links a:nth-child(4) { background-color: #E4405F; } /* Pink untuk Instagram */
+        .contact-links a:nth-child(4):hover { background-color: #C13584; }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #8B4513;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Batik Garutan RM</h1>
+        <p>Katalog Batik Tradisional Garutan - Kualitas Terbaik untuk Anda</p>
+    </header>
+    
+    <div class="container">
+        <h2>Tentang Kami</h2>
+        <p>Selamat datang di Batik Garutan RM! Kami menyediakan koleksi batik asli Garutan dengan motif tradisional dan modern. Cocok untuk pakaian sehari-hari, acara formal, atau hadiah spesial. Pesan sekarang dan dapatkan diskon!</p>
+        
+        <h2>Kontak & Link</h2>
+        <div class="contact-links">
+            <a href="https://wa.me/6281234567890?text=Halo%20Batik%20Garutan%20RM%2C%20saya%20mau%20pesan%20batik" target="_blank">WhatsApp: +62 812-3456-7890</a>
+            <a href="https://shopee.co.id/batikgarutanrm" target="_blank">Shopee: Batik Garutan RM</a>
+            <a href="https://tiktok.com/@batikgarutanrm" target="_blank">TikTok: @batikgarutanrm</a>
+            <a href="https://www.instagram.com/batikgarutan_rm/" target="_blank">Instagram: @batikgarutanrm</a>
+            <!-- Tambah lainnya jika perlu -->
+            <a href="mailto:info@batikgarutanrm.com">Email: info@batikgarutanrm.com</a>
+        </div>
+        
+        <h2>Alamat</h2>
+        <p>Jl. Garutan No. 123, Bandung, Jawa Barat, Indonesia</p>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 Batik Garutan RM. Semua hak dilindungi.</p>
+    </footer>
+    
+    <script>
+        // Opsional: Tambah interaktivitas, misalnya alert saat klik
+        document.querySelectorAll('.contact-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                console.log('Link diklik: ' + link.textContent);
+            });
+        });
+    </script>
+</body>
+</html>
